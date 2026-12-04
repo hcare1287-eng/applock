@@ -1,0 +1,6 @@
+{
+  "name": "LockGuard",
+  "description": "App lock and privacy vault with PIN, biometric unlock, intruder selfie log, and calculator disguise mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
